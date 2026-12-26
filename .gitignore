@@ -1,0 +1,34 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# MacBook
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.yml
+application-local.properties
+application-secret.yml
+
+# Logs
+*.log
+logs/
+
+# Security
+*.pem
+*.key
+kubernetes/secrets/
+
+# Build directories
+build/
+out/
