@@ -75,3 +75,7 @@ Under active development.
 ## Author
 
 Ritik Gupta
+## Development Progress
+
+- Day 1: Maven parent project initialized.
+- Git and GitHub integration configured.
