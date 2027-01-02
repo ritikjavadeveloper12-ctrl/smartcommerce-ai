@@ -27,8 +27,12 @@ public class Product
     @Column(nullable = false, length = 100)
     private String name;
 
+    @Column(columnDefinition = "TEXT")
+    private String description;
+
     @Column(nullable = false,precision = 10,scale = 2)
     private BigDecimal price;
+
 
     @ManyToOne(fetch = FetchType.LAZY, optional=false)
     @JoinColumn(name="category_id", nullable = false)
